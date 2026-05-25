@@ -1,0 +1,1 @@
+# VEDA.AI---Diagn-stico-Estrat-gico
